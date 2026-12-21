@@ -1,0 +1,9 @@
+K,"Shared status
+FDR at c = 1.6449","Shared status
+c for q = 10%","Independent statuses
+FDR at c = 1.6449","Independent statuses
+c for q = 10%"
+1,41.33%,2.7865,41.33%,2.7865
+5,67.20%,2.9735,38.51%,2.7759
+10,78.32%,3.1065,35.03%,2.7619
+20,85.24%,3.2635,28.59%,2.7305

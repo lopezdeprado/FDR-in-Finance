@@ -1,0 +1,4 @@
+Conditioning information,Null probability,Decision at q = 10%
+Pre-specified approval event: maximum score at least 3.2,8.04%,Passes the threshold-based SFDR rule
+Exact winning discovery score: 3.2,24.81%,Fails an exact-evidence posterior rule
+Exact discovery score 3.2 and independent validation score 2.0,4.27%,Passes the exact-evidence posterior rule

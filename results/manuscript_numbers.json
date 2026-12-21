@@ -1,0 +1,222 @@
+{
+  "section_4_4": {
+    "cutoff": 1.96,
+    "case_A": {
+      "K": 10,
+      "pi0": 0.95,
+      "delta": 0.3,
+      "alpha": 0.024997895148220435,
+      "beta": 0.9515427737332772,
+      "family_null_prevalence": 0.5987369392383787,
+      "family_alpha": 0.22365361940347536,
+      "family_beta": 0.7531960884251249,
+      "family_FDR": 0.574860360868385
+    },
+    "case_B": {
+      "K": 1,
+      "pi0": 0.15,
+      "alpha": 0.024997895148220435,
+      "beta": 0.9515427737332772,
+      "FDR": 0.0834406742755947
+    }
+  },
+  "section_4_4_largest_Table_2_difference": 0.0101438494253991,
+  "section_5": {
+    "alpha": 0.05,
+    "beta": 0.9,
+    "pi0": 0.9,
+    "K": 5,
+    "family_null_prevalence": 0.5904900000000001,
+    "family_alpha": 0.22621906250000023,
+    "family_beta": 0.7245771630882027,
+    "family_FDR": 0.5421963202650197
+  },
+  "section_6_1": {
+    "panel_start": "1926-01-30",
+    "panel_end": "2024-12-31",
+    "predictors": 212,
+    "discovery_months": {
+      "min": 49.0,
+      "mean": 350.8867924528302,
+      "median": 336.0,
+      "max": 1020.0
+    },
+    "Sharpe_ratio": {
+      "mean": 0.2285610040711532,
+      "median": 0.19348591264840426,
+      "std": 0.1503656198014985,
+      "skew": 1.7954646263393346,
+      "kurt": 4.578959820432656,
+      "min": -0.1393069917008868,
+      "max": 0.9166829305949744
+    },
+    "negative_observations": 4,
+    "observations_above_cutoff": 194
+  },
+  "section_6_6": {
+    "one_sided_cutoff": 1.6448536269514729,
+    "baseline": {
+      "atom_weight": 0.9799794442730415,
+      "null_prevalence": 0.9899897221365208,
+      "delta1": 0.0,
+      "tau1": 0.21771191552219413,
+      "p": 0.006186893617717484,
+      "mean_K": 161.63200174256878,
+      "loglik": 159.18674178156007,
+      "family_FDR": 0.32042724360333763,
+      "selected_FDR": 0.5310194731380864,
+      "point_selected_FDR": 0.5305375746927058
+    },
+    "flexible_single_loglik": 135.28113988173413,
+    "best_fixed_count_loglik": 130.89768860901444,
+    "best_fixed_count": 6,
+    "parametric_bootstrap": {
+      "replications": 399,
+      "selected_FDR_interval": [
+        0.4517683319582029,
+        0.6344019106300123
+      ],
+      "family_FDR_interval": [
+        0.24263639631842196,
+        0.5196762348398165
+      ]
+    },
+    "calendar_stability": {
+      "replications": 399,
+      "selected_FDR_interval": [
+        0.0010968056814734692,
+        0.49626273972170865
+      ],
+      "family_FDR_interval": [
+        0.0010966337330674755,
+        0.30832509446928713
+      ]
+    },
+    "null_bootstrap_SD": 1.0912951659074344,
+    "null_bootstrap_positive_tail": 0.053615841959400244,
+    "candidate_archive_simulation": {
+      "studies": 200000,
+      "discoveries": 181006,
+      "selected_FDR": 0.5280432692838911,
+      "family_FDR": 0.3174977625051103,
+      "Monte_Carlo_SE": [
+        0.0011733818388611785,
+        0.0010941475411239384
+      ],
+      "exact": [
+        0.5310194731380864,
+        0.32042724360333763
+      ]
+    }
+  },
+  "section_6_7": {
+    "training_predictors": 165,
+    "holdout_predictors": 161,
+    "observed_mean": 0.08650546980135095,
+    "free_scale_training": {
+      "K": 8,
+      "null_scale": 1.9901983692734313,
+      "loglik": 127.76434638963883,
+      "delta1": 0.0,
+      "tau1": 0.2540408631013615
+    },
+    "MSE_interval_vs_single": [
+      -0.01154518376377553,
+      0.0033121066292100703
+    ],
+    "MSE_interval_vs_flexible": [
+      -0.013661909311612106,
+      -0.000342925161579765
+    ],
+    "portfolio": {
+      "retained_N": 120,
+      "excluded_N": 41,
+      "changed_memberships": 0,
+      "mean_returns": [
+        0.08650507740152354,
+        0.11037425549080439,
+        0.016920268891093784
+      ],
+      "annualized_SRs": [
+        1.4376370133539544,
+        1.5017236337008466,
+        0.35047720510322244
+      ],
+      "SR_gain_interval": [
+        -0.05276604644959196,
+        0.17373641044706742
+      ]
+    }
+  },
+  "section_7_6": {
+    "alpha": 0.05,
+    "c": 1.6448536269514729,
+    "table5": [
+      {
+        "K": 1,
+        "shared_FDR": 0.4133142171444273,
+        "shared_cutoff": 2.7864978383509196,
+        "iid_FDR": 0.41331421714442745,
+        "iid_cutoff": 2.7864978383509196
+      },
+      {
+        "K": 5,
+        "shared_FDR": 0.6719777085777983,
+        "shared_cutoff": 2.973499029597043,
+        "iid_FDR": 0.3851261704124121,
+        "iid_cutoff": 2.7759180956965506
+      },
+      {
+        "K": 10,
+        "shared_FDR": 0.7831510164958695,
+        "shared_cutoff": 3.1065053176989363,
+        "iid_FDR": 0.3503107957860325,
+        "iid_cutoff": 2.761859702589458
+      },
+      {
+        "K": 20,
+        "shared_FDR": 0.8523685990804536,
+        "shared_cutoff": 3.263472582699123,
+        "iid_FDR": 0.28586553166587736,
+        "iid_cutoff": 2.7304681042653294
+      }
+    ],
+    "table6": [
+      {
+        "rho": 0.0,
+        "FDR": 0.7831510164958695,
+        "cutoff": 3.1065053176989363
+      },
+      {
+        "rho": 0.5,
+        "FDR": 0.6975508232851066,
+        "cutoff": 3.2299749191184857
+      },
+      {
+        "rho": 0.9,
+        "FDR": 0.5625396871061518,
+        "cutoff": 3.136081573727493
+      },
+      {
+        "rho": 1.0,
+        "FDR": 0.4133142171444273,
+        "cutoff": 2.7864978383509196
+      }
+    ],
+    "iid_K10_family_FDR_at_initial_cutoff": 0.20448291128279653,
+    "table7": {
+      "threshold_event": 0.08036461746686566,
+      "exact_score": 0.2481050181842565,
+      "with_validation": 0.04274798868976601,
+      "iid_exact": 0.09950153196799226
+    },
+    "uncertain_budget_range_at_3point2": [
+      0.05100240772794976,
+      0.11859379174102434
+    ]
+  },
+  "appendix_A_4": {
+    "studentization_error": 0.0,
+    "quadrature_selected_error": 9.547918011776346e-15
+  }
+}

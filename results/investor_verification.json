@@ -1,0 +1,203 @@
+{
+  "section_4_4": {
+    "cutoff": 1.96,
+    "case_A": {
+      "K": 10,
+      "pi0": 0.95,
+      "delta": 0.3,
+      "alpha": 0.024997895148220435,
+      "beta": 0.9515427737332772,
+      "family_null_prevalence": 0.5987369392383787,
+      "family_alpha": 0.22365361940347536,
+      "family_beta": 0.7531960884251249,
+      "family_FDR": 0.574860360868385
+    },
+    "case_B": {
+      "K": 1,
+      "pi0": 0.15,
+      "alpha": 0.024997895148220435,
+      "beta": 0.9515427737332772,
+      "FDR": 0.0834406742755947
+    }
+  },
+  "section_7": {
+    "alpha": 0.05,
+    "c": 1.6448536269514729,
+    "table5": [
+      {
+        "K": 1,
+        "shared_FDR": 0.4133142171444273,
+        "shared_cutoff": 2.7864978383509196,
+        "iid_FDR": 0.41331421714442745,
+        "iid_cutoff": 2.7864978383509196
+      },
+      {
+        "K": 5,
+        "shared_FDR": 0.6719777085777983,
+        "shared_cutoff": 2.973499029597043,
+        "iid_FDR": 0.3851261704124121,
+        "iid_cutoff": 2.7759180956965506
+      },
+      {
+        "K": 10,
+        "shared_FDR": 0.7831510164958695,
+        "shared_cutoff": 3.1065053176989363,
+        "iid_FDR": 0.3503107957860325,
+        "iid_cutoff": 2.761859702589458
+      },
+      {
+        "K": 20,
+        "shared_FDR": 0.8523685990804536,
+        "shared_cutoff": 3.263472582699123,
+        "iid_FDR": 0.28586553166587736,
+        "iid_cutoff": 2.7304681042653294
+      }
+    ],
+    "table6": [
+      {
+        "rho": 0.0,
+        "FDR": 0.7831510164958695,
+        "cutoff": 3.1065053176989363
+      },
+      {
+        "rho": 0.5,
+        "FDR": 0.6975508232851066,
+        "cutoff": 3.2299749191184857
+      },
+      {
+        "rho": 0.9,
+        "FDR": 0.5625396871061518,
+        "cutoff": 3.136081573727493
+      },
+      {
+        "rho": 1.0,
+        "FDR": 0.4133142171444273,
+        "cutoff": 2.7864978383509196
+      }
+    ],
+    "iid_K10_family_FDR_at_initial_cutoff": 0.20448291128279653,
+    "table7": {
+      "threshold_event": 0.08036461746686566,
+      "exact_score": 0.2481050181842565,
+      "with_validation": 0.04274798868976601,
+      "iid_exact": 0.09950153196799226
+    },
+    "uncertain_budget_range_at_3point2": [
+      0.05100240772794976,
+      0.11859379174102434
+    ]
+  },
+  "candidate_search_simulations": [
+    {
+      "K": 1,
+      "shared_status": true,
+      "rho": 0.0,
+      "trials": 200000,
+      "approvals": 21879,
+      "selected_FDR": 0.4147355912061794,
+      "family_FDR": 0.4147355912061794,
+      "exact_selected_FDR": 0.4133142171444273,
+      "Monte_Carlo_SE": 0.003329118238900743
+    },
+    {
+      "K": 1,
+      "shared_status": false,
+      "rho": 0.0,
+      "trials": 200000,
+      "approvals": 21740,
+      "selected_FDR": 0.41195952161913524,
+      "family_FDR": 0.41195952161913524,
+      "exact_selected_FDR": 0.41331421714442745,
+      "Monte_Carlo_SE": 0.0033397440465881647
+    },
+    {
+      "K": 5,
+      "shared_status": true,
+      "rho": 0.0,
+      "trials": 200000,
+      "approvals": 60448,
+      "selected_FDR": 0.6692694547379566,
+      "family_FDR": 0.6692694547379566,
+      "exact_selected_FDR": 0.6719777085777983,
+      "Monte_Carlo_SE": 0.0019095812607626732
+    },
+    {
+      "K": 5,
+      "shared_status": false,
+      "rho": 0.0,
+      "trials": 200000,
+      "approvals": 87430,
+      "selected_FDR": 0.3865263639483015,
+      "family_FDR": 0.3049067825689123,
+      "exact_selected_FDR": 0.3851261704124121,
+      "Monte_Carlo_SE": 0.0016457515804706904
+    },
+    {
+      "K": 10,
+      "shared_status": true,
+      "rho": 0.0,
+      "trials": 200000,
+      "approvals": 92240,
+      "selected_FDR": 0.7830333911535126,
+      "family_FDR": 0.7830333911535126,
+      "exact_selected_FDR": 0.7831510164958695,
+      "Monte_Carlo_SE": 0.0013568811405215236
+    },
+    {
+      "K": 10,
+      "shared_status": false,
+      "rho": 0.0,
+      "trials": 200000,
+      "approvals": 137053,
+      "selected_FDR": 0.34804783550889073,
+      "family_FDR": 0.20537310383574237,
+      "exact_selected_FDR": 0.3503107957860325,
+      "Monte_Carlo_SE": 0.0012886509927379913
+    },
+    {
+      "K": 20,
+      "shared_status": true,
+      "rho": 0.0,
+      "trials": 200000,
+      "approvals": 135857,
+      "selected_FDR": 0.8518663005954791,
+      "family_FDR": 0.8518663005954791,
+      "exact_selected_FDR": 0.8523685990804536,
+      "Monte_Carlo_SE": 0.0009624143311545534
+    },
+    {
+      "K": 20,
+      "shared_status": false,
+      "rho": 0.0,
+      "trials": 200000,
+      "approvals": 179649,
+      "selected_FDR": 0.2855178709594821,
+      "family_FDR": 0.08621812534442162,
+      "exact_selected_FDR": 0.28586553166587736,
+      "Monte_Carlo_SE": 0.0010660031602835358
+    },
+    {
+      "K": 10,
+      "shared_status": true,
+      "rho": 0.5,
+      "trials": 200000,
+      "approvals": 63743,
+      "selected_FDR": 0.6959666159421427,
+      "family_FDR": 0.6959666159421427,
+      "exact_selected_FDR": 0.6975508232851066,
+      "Monte_Carlo_SE": 0.001819273030851273
+    },
+    {
+      "K": 10,
+      "shared_status": true,
+      "rho": 0.9,
+      "trials": 200000,
+      "approvals": 37161,
+      "selected_FDR": 0.5655391404967574,
+      "family_FDR": 0.5655391404967574,
+      "exact_selected_FDR": 0.5625396871061518,
+      "Monte_Carlo_SE": 0.0025733699016674016
+    }
+  ],
+  "simulation_tolerance": "6 Monte Carlo standard errors"
+}

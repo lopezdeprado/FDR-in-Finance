@@ -1,0 +1,23 @@
+{
+  "manuscript": "The_FDR_in_Finance_v8_Benchmarks_Defined.docx",
+  "manuscript_sha256": "0bf87e43099910fa567552b353bea84dcf6e328a28954492b465a2740eaa6b83",
+  "table_rows_checked": {
+    "Table_2": 9,
+    "Table_3": 6,
+    "Table_4_Panel_A": 5,
+    "Table_4_Panel_B": 5,
+    "Table_4_Panel_C": 3,
+    "Table_5": 4,
+    "Table_6": 4,
+    "Table_7": 3,
+    "Table_1": 13
+  },
+  "quantities_checked_against_text": 75,
+  "figures_rebuilt": 8,
+  "figures_matching_manuscript_pixels": [
+    "Figure_5.png",
+    "Figure_6.png",
+    "Figure_7.png",
+    "Figure_8.png"
+  ]
+}

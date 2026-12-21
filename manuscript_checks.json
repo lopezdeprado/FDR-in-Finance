@@ -1,0 +1,616 @@
+{
+  "manuscript": "The_FDR_in_Finance_v8_Benchmarks_Defined.docx",
+  "manuscript_sha256": "0bf87e43099910fa567552b353bea84dcf6e328a28954492b465a2740eaa6b83",
+  "tables": {
+    "Table_2": [
+      [
+        "x",
+        "Case_A",
+        "Case_B",
+        "Diff"
+      ],
+      [
+        "2",
+        "0.920",
+        "0.919",
+        "0.001"
+      ],
+      [
+        "2.25",
+        "0.522",
+        "0.525",
+        "0.002"
+      ],
+      [
+        "2.5",
+        "0.275",
+        "0.284",
+        "0.009"
+      ],
+      [
+        "2.75",
+        "0.135",
+        "0.145",
+        "0.010"
+      ],
+      [
+        "3",
+        "0.062",
+        "0.070",
+        "0.008"
+      ],
+      [
+        "3.25",
+        "0.027",
+        "0.032",
+        "0.005"
+      ],
+      [
+        "3.5",
+        "0.011",
+        "0.014",
+        "0.003"
+      ],
+      [
+        "3.75",
+        "0.004",
+        "0.006",
+        "0.001"
+      ],
+      [
+        "4",
+        "0.002",
+        "0.002",
+        "0.001"
+      ]
+    ],
+    "Table_3": [
+      [
+        "Model",
+        "Mean K",
+        "Nullprevalence",
+        "Loglikelihood",
+        "FamilyFDR",
+        "SelectedFDR"
+      ],
+      [
+        "Common count, K = 1",
+        "1.0",
+        "0.0313",
+        "114.661",
+        "0.07%",
+        "0.07%"
+      ],
+      [
+        "Common count, K = 6",
+        "6.0",
+        "0.5679",
+        "130.898",
+        "0.39%",
+        "2.15%"
+      ],
+      [
+        "Heterogeneous, Gaussian",
+        "161.6",
+        "0.9900",
+        "159.187",
+        "32.04%",
+        "53.10%"
+      ],
+      [
+        "Heterogeneous, positive effects",
+        "141.6",
+        "0.9764",
+        "164.309",
+        "15.93%",
+        "46.38%"
+      ],
+      [
+        "Sparse genuine, Gaussian",
+        "72.7",
+        "0.2414",
+        "161.896",
+        "20.88%",
+        "44.94%"
+      ],
+      [
+        "Sparse genuine, positive effects",
+        "51.3",
+        "0.2438",
+        "166.315",
+        "19.72%",
+        "36.24%"
+      ]
+    ],
+    "Table_4_Panel_A": [
+      [
+        "Sampling model",
+        "N",
+        "Mean K",
+        "π₀",
+        "Selected FDR"
+      ],
+      [
+        "AR(1)",
+        "212",
+        "161.6",
+        "0.9900",
+        "0.5310"
+      ],
+      [
+        "AR(1), bootstrap scale",
+        "212",
+        "109.7",
+        "0.9870",
+        "0.5627"
+      ],
+      [
+        "HAC, lag 6",
+        "212",
+        "174.1",
+        "0.9903",
+        "0.5223"
+      ],
+      [
+        "HAC, lag 12",
+        "212",
+        "144.1",
+        "0.9884",
+        "0.5145"
+      ],
+      [
+        "HAC, lag 24",
+        "212",
+        "149.2",
+        "0.9890",
+        "0.5267"
+      ]
+    ],
+    "Table_4_Panel_B": [
+      [
+        "Forecast model",
+        "Mean forecast",
+        "MSE"
+      ],
+      [
+        "Heterogeneous search",
+        "0.1280",
+        "0.03223"
+      ],
+      [
+        "Common count, fixed null",
+        "0.1920",
+        "0.03197"
+      ],
+      [
+        "Single fixed null",
+        "0.2205",
+        "0.03657"
+      ],
+      [
+        "Flexible single trial",
+        "0.2213",
+        "0.03926"
+      ],
+      [
+        "Search, free null scale",
+        "0.0690",
+        "0.02420"
+      ]
+    ],
+    "Table_4_Panel_C": [
+      [
+        "Portfolio",
+        "Predictors",
+        "Mean scaled return",
+        "Annualized SR"
+      ],
+      [
+        "All predictors",
+        "161",
+        "0.0865",
+        "1.438"
+      ],
+      [
+        "Retained predictors",
+        "120",
+        "0.1104",
+        "1.502"
+      ],
+      [
+        "Excluded predictors",
+        "41",
+        "0.0169",
+        "0.350"
+      ]
+    ],
+    "Table_5": [
+      [
+        "K",
+        "Shared statusFDR at c = 1.6449",
+        "Shared statusc for q = 10%",
+        "Independent statusesFDR at c = 1.6449",
+        "Independent statusesc for q = 10%"
+      ],
+      [
+        "1",
+        "41.33%",
+        "2.7865",
+        "41.33%",
+        "2.7865"
+      ],
+      [
+        "5",
+        "67.20%",
+        "2.9735",
+        "38.51%",
+        "2.7759"
+      ],
+      [
+        "10",
+        "78.32%",
+        "3.1065",
+        "35.03%",
+        "2.7619"
+      ],
+      [
+        "20",
+        "85.24%",
+        "3.2635",
+        "28.59%",
+        "2.7305"
+      ]
+    ],
+    "Table_6": [
+      [
+        "Error correlation ρ",
+        "FDR at c = 1.6449",
+        "Threshold for q = 10%"
+      ],
+      [
+        "0.0",
+        "78.32%",
+        "3.1065"
+      ],
+      [
+        "0.5",
+        "69.76%",
+        "3.2300"
+      ],
+      [
+        "0.9",
+        "56.25%",
+        "3.1361"
+      ],
+      [
+        "1.0",
+        "41.33%",
+        "2.7865"
+      ]
+    ],
+    "Table_7": [
+      [
+        "Conditioning information",
+        "Null probability",
+        "Decision at q = 10%"
+      ],
+      [
+        "Pre-specified approval event: maximum score at least 3.2",
+        "8.04%",
+        "Passes the threshold-based SFDR rule"
+      ],
+      [
+        "Exact winning discovery score: 3.2",
+        "24.81%",
+        "Fails an exact-evidence posterior rule"
+      ],
+      [
+        "Exact discovery score 3.2 and independent validation score 2.0",
+        "4.27%",
+        "Passes the exact-evidence posterior rule"
+      ]
+    ]
+  },
+  "prose": [
+    {
+      "result": "section_4_4.cutoff",
+      "displayed": "1.96"
+    },
+    {
+      "result": "section_4_4.case_A.K",
+      "displayed": "10"
+    },
+    {
+      "result": "section_4_4.case_A.pi0",
+      "displayed": "0.95"
+    },
+    {
+      "result": "section_4_4.case_A.delta",
+      "displayed": "0.3"
+    },
+    {
+      "result": "section_4_4.case_A.alpha",
+      "displayed": "0.025"
+    },
+    {
+      "result": "section_4_4.case_A.beta",
+      "displayed": "0.952"
+    },
+    {
+      "result": "section_4_4.case_A.family_null_prevalence",
+      "displayed": "0.599"
+    },
+    {
+      "result": "section_4_4.case_A.family_alpha",
+      "displayed": "0.224"
+    },
+    {
+      "result": "section_4_4.case_A.family_beta",
+      "displayed": "0.753"
+    },
+    {
+      "result": "section_4_4.case_A.family_FDR",
+      "displayed": "0.575"
+    },
+    {
+      "result": "section_4_4.case_B.K",
+      "displayed": "1"
+    },
+    {
+      "result": "section_4_4.case_B.pi0",
+      "displayed": "0.15"
+    },
+    {
+      "result": "section_4_4.case_B.FDR",
+      "displayed": "0.083"
+    },
+    {
+      "result": "section_4_4_largest_Table_2_difference",
+      "displayed": "1.0%"
+    },
+    {
+      "result": "section_5.alpha",
+      "displayed": "0.05"
+    },
+    {
+      "result": "section_5.beta",
+      "displayed": "0.90"
+    },
+    {
+      "result": "section_5.pi0",
+      "displayed": "0.90"
+    },
+    {
+      "result": "section_5.K",
+      "displayed": "5"
+    },
+    {
+      "result": "section_5.family_null_prevalence",
+      "displayed": "0.5905"
+    },
+    {
+      "result": "section_5.family_alpha",
+      "displayed": "0.2262"
+    },
+    {
+      "result": "section_5.family_beta",
+      "displayed": "0.7246"
+    },
+    {
+      "result": "section_5.family_FDR",
+      "displayed": "0.5422"
+    },
+    {
+      "result": "section_6_1.predictors",
+      "displayed": "212"
+    },
+    {
+      "result": "section_6_1.discovery_months.min",
+      "displayed": "49"
+    },
+    {
+      "result": "section_6_1.discovery_months.mean",
+      "displayed": "350.89"
+    },
+    {
+      "result": "section_6_1.discovery_months.median",
+      "displayed": "336"
+    },
+    {
+      "result": "section_6_1.discovery_months.max",
+      "displayed": "1020"
+    },
+    {
+      "result": "section_6_1.Sharpe_ratio.mean",
+      "displayed": "0.2286"
+    },
+    {
+      "result": "section_6_1.Sharpe_ratio.median",
+      "displayed": "0.1935"
+    },
+    {
+      "result": "section_6_1.Sharpe_ratio.std",
+      "displayed": "0.1504"
+    },
+    {
+      "result": "section_6_1.Sharpe_ratio.skew",
+      "displayed": "1.7955"
+    },
+    {
+      "result": "section_6_1.Sharpe_ratio.kurt",
+      "displayed": "4.5790"
+    },
+    {
+      "result": "section_6_1.Sharpe_ratio.min",
+      "displayed": "-0.1393"
+    },
+    {
+      "result": "section_6_1.Sharpe_ratio.max",
+      "displayed": "0.9167"
+    },
+    {
+      "result": "section_6_1.negative_observations",
+      "displayed": "4"
+    },
+    {
+      "result": "section_6_6.one_sided_cutoff",
+      "displayed": "1.6449"
+    },
+    {
+      "result": "section_6_6.baseline.atom_weight",
+      "displayed": "0.9800"
+    },
+    {
+      "result": "section_6_6.baseline.mean_K",
+      "displayed": "161.6"
+    },
+    {
+      "result": "section_6_6.baseline.delta1",
+      "displayed": "0.0000"
+    },
+    {
+      "result": "section_6_6.baseline.tau1",
+      "displayed": "0.2177"
+    },
+    {
+      "result": "section_6_6.baseline.null_prevalence",
+      "displayed": "0.9900"
+    },
+    {
+      "result": "section_6_6.baseline.family_FDR",
+      "displayed": "32.04%"
+    },
+    {
+      "result": "section_6_6.baseline.selected_FDR",
+      "displayed": "53.10%"
+    },
+    {
+      "result": "section_6_6.baseline.point_selected_FDR",
+      "displayed": "53.05%"
+    },
+    {
+      "result": "section_6_6.baseline.loglik",
+      "displayed": "159.187"
+    },
+    {
+      "result": "section_6_6.flexible_single_loglik",
+      "displayed": "135.281"
+    },
+    {
+      "result": "section_6_6.best_fixed_count_loglik",
+      "displayed": "130.898"
+    },
+    {
+      "result": "section_6_6.best_fixed_count",
+      "displayed": "6"
+    },
+    {
+      "result": "section_6_6.parametric_bootstrap.replications",
+      "displayed": "399"
+    },
+    {
+      "result": "section_6_6.parametric_bootstrap.selected_FDR_interval.0",
+      "displayed": "45.2%"
+    },
+    {
+      "result": "section_6_6.parametric_bootstrap.selected_FDR_interval.1",
+      "displayed": "63.4%"
+    },
+    {
+      "result": "section_6_6.calendar_stability.selected_FDR_interval.0",
+      "displayed": "0.1%"
+    },
+    {
+      "result": "section_6_6.calendar_stability.selected_FDR_interval.1",
+      "displayed": "49.6%"
+    },
+    {
+      "result": "section_6_6.null_bootstrap_SD",
+      "displayed": "1.091"
+    },
+    {
+      "result": "section_6_6.null_bootstrap_positive_tail",
+      "displayed": "5.36%"
+    },
+    {
+      "result": "section_6_6.candidate_archive_simulation.studies",
+      "displayed": "200000"
+    },
+    {
+      "result": "section_6_7.training_predictors",
+      "displayed": "165"
+    },
+    {
+      "result": "section_6_7.holdout_predictors",
+      "displayed": "161"
+    },
+    {
+      "result": "section_6_7.observed_mean",
+      "displayed": "0.0865"
+    },
+    {
+      "result": "section_6_7.free_scale_training.K",
+      "displayed": "8"
+    },
+    {
+      "result": "section_6_7.free_scale_training.null_scale",
+      "displayed": "1.9902"
+    },
+    {
+      "result": "section_6_7.MSE_interval_vs_single.0",
+      "displayed": "-0.01155"
+    },
+    {
+      "result": "section_6_7.MSE_interval_vs_single.1",
+      "displayed": "0.00331"
+    },
+    {
+      "result": "section_6_7.MSE_interval_vs_flexible.0",
+      "displayed": "-0.01366"
+    },
+    {
+      "result": "section_6_7.MSE_interval_vs_flexible.1",
+      "displayed": "-0.00034"
+    },
+    {
+      "result": "section_6_7.portfolio.retained_N",
+      "displayed": "120"
+    },
+    {
+      "result": "section_6_7.portfolio.excluded_N",
+      "displayed": "41"
+    },
+    {
+      "result": "section_6_7.portfolio.annualized_SRs.0",
+      "displayed": "1.44"
+    },
+    {
+      "result": "section_6_7.portfolio.annualized_SRs.1",
+      "displayed": "1.50"
+    },
+    {
+      "result": "section_6_7.portfolio.SR_gain_interval.0",
+      "displayed": "-0.05"
+    },
+    {
+      "result": "section_6_7.portfolio.SR_gain_interval.1",
+      "displayed": "0.17"
+    },
+    {
+      "result": "section_7_6.iid_K10_family_FDR_at_initial_cutoff",
+      "displayed": "20.45%"
+    },
+    {
+      "result": "section_7_6.uncertain_budget_range_at_3point2.0",
+      "displayed": "5.10%"
+    },
+    {
+      "result": "section_7_6.uncertain_budget_range_at_3point2.1",
+      "displayed": "11.86%"
+    },
+    {
+      "result": "section_7_6.table7.iid_exact",
+      "displayed": "9.95%"
+    }
+  ]
+}

@@ -1,0 +1,296 @@
+{
+  "Table 1": [
+    [
+      "Study",
+      "Object estimated",
+      "Evidence and assumptions",
+      "Scope of comparison"
+    ],
+    [
+      "Chen and Zimmermann (2020)",
+      "Publication-bias shrinkage and published-predictor FDR",
+      "Dispersion relative to sampling noise under a publication model",
+      "Different target from a latent candidate base rate; assess its own restrictions"
+    ],
+    [
+      "Jensen, Kelly and Pedersen (2023)",
+      "Factor replication and posterior alphas",
+      "Theory-motivated hierarchy, themes, and international validation",
+      "Continuous prior and replication objects differ from a point-null candidate mixture"
+    ],
+    [
+      "Chinco, Neuhierl and Weber (2021)",
+      "Predictor-level anomaly base rate",
+      "Penalized-regression prior mapping and subsequent trading evidence",
+      "Not an estimate of hidden within-study trial prevalence or count"
+    ],
+    [
+      "Chen (2026)",
+      "Upper bounds on FDR and null prevalence",
+      "Calibrated null, documented candidate sets, and transfer assumptions",
+      "Bounds need not point-identify all structural parameters"
+    ],
+    [
+      "Chen, Lopez-Lira and Zimmermann (2025)",
+      "Later performance of mined and reviewed predictors",
+      "Disclosed systematic mining and post-sample returns",
+      "Observed search and validation supply relevant additional information"
+    ],
+    [
+      "Chen and Dim (2025)",
+      "Systematic candidate generation and portfolio prediction",
+      "Empirical Bayes and post-sample portfolio evaluation",
+      "Predictive value differs from an exact-null prevalence"
+    ],
+    [
+      "This paper",
+      "Family-level and selected-candidate FDR under a search model",
+      "Known sampling null, heterogeneous search budgets, and chronological validation",
+      "Selected null strategies can win despite genuine factors in the opportunity set"
+    ]
+  ],
+  "Table 2": [
+    [
+      "x",
+      "Case_A_K10",
+      "Case_B_K1",
+      "A_vs_B",
+      "Case_A_K1",
+      "control_vs_B"
+    ],
+    [
+      2.0,
+      0.9203611732734418,
+      0.9188851980517594,
+      0.001475975221682413,
+      0.9109710928975975,
+      0.00791410515416191
+    ],
+    [
+      2.25,
+      0.5224370779926231,
+      0.5247975008531315,
+      0.0023604228605084154,
+      0.49263383621534107,
+      0.03216366463779041
+    ],
+    [
+      2.5,
+      0.27483427243452413,
+      0.283708387700374,
+      0.008874115265849858,
+      0.25197314898185924,
+      0.03173523871851475
+    ],
+    [
+      2.75,
+      0.1349072484584184,
+      0.14505109788381754,
+      0.010143849425399143,
+      0.12181164098087374,
+      0.023239456902943795
+    ],
+    [
+      3.0,
+      0.0620861082936557,
+      0.07008299319723198,
+      0.007996884903576279,
+      0.05562490974342029,
+      0.014458083453811686
+    ],
+    [
+      3.25,
+      0.026866990366326622,
+      0.03197922720719236,
+      0.005112236840865737,
+      0.023981528760288126,
+      0.007997698446904233
+    ],
+    [
+      3.5,
+      0.010949516436991309,
+      0.013773579390433052,
+      0.0028240629534417427,
+      0.009757207266091144,
+      0.004016372124341907
+    ],
+    [
+      3.75,
+      0.004205658817166395,
+      0.005596823404630731,
+      0.0013911645874643361,
+      0.003745046146724854,
+      0.0018517772579058765
+    ],
+    [
+      4.0,
+      0.0015227762387517525,
+      0.0021447273858451457,
+      0.0006219511470933932,
+      0.0013556170529034559,
+      0.0007891103329416898
+    ]
+  ],
+  "Table 3": [
+    [
+      "Model",
+      "Mean K",
+      "Null prevalence",
+      "Log likelihood",
+      "Family FDR",
+      "Selected FDR"
+    ],
+    [
+      "Common count, K = 1",
+      1.0,
+      1.5229979512760353e-08,
+      114.66110036869298,
+      5.06256768939363e-10,
+      5.062567689393448e-10
+    ],
+    [
+      "Common count, K = 6",
+      6.0,
+      0.1357173530930703,
+      130.89768860901444,
+      1.141781206733617e-06,
+      0.0095044064062675
+    ],
+    [
+      "Heterogeneous, Gaussian",
+      161.63200174256878,
+      0.9799794442730415,
+      159.18674178156007,
+      0.13802595726701708,
+      0.493400552583363
+    ],
+    [
+      "Heterogeneous, positive effects",
+      141.5684623824544,
+      0.9764136737589012,
+      164.30906970741344,
+      0.12443481775623985,
+      0.42445044605305005
+    ],
+    [
+      "Sparse genuine, Gaussian",
+      72.71412308234619,
+      1.549748836273539e-08,
+      161.8962479858311,
+      1.2116520285318541e-08,
+      0.4123679011725041
+    ],
+    [
+      "Sparse genuine, positive effects",
+      51.336372977718106,
+      0.24380604125099598,
+      166.31487001620786,
+      0.16735880687702878,
+      0.3221616914391823
+    ]
+  ],
+  "Table 4": {
+    "Panel A": [
+      [
+        "Sampling model",
+        "N",
+        "Mean K",
+        "pi0",
+        "Selected FDR"
+      ],
+      [
+        "AR(1)",
+        212,
+        161.63200174256878,
+        0.9799794442730416,
+        0.493400552583363
+      ],
+      [
+        "AR(1), bootstrap scale",
+        212,
+        109.69576678448504,
+        0.9740611575364057,
+        0.5301307736169846
+      ],
+      [
+        "HAC, lag 6",
+        212,
+        174.14811492976793,
+        0.9805794001248324,
+        0.4862009144161321
+      ],
+      [
+        "HAC, lag 12",
+        212,
+        144.13859764925397,
+        0.9767088289609172,
+        0.4732627333715826
+      ],
+      [
+        "HAC, lag 24",
+        212,
+        149.21966753411206,
+        0.9779303534147872,
+        0.4869236469618925
+      ]
+    ],
+    "Panel B": [
+      [
+        "Forecast model",
+        "Mean forecast",
+        "MSE"
+      ],
+      [
+        "Heterogeneous search",
+        0.12802867398222886,
+        0.032228973684530225
+      ],
+      [
+        "Common count, fixed null",
+        0.1920182412729645,
+        0.031967478244309906
+      ],
+      [
+        "Single fixed null",
+        0.22051007888913005,
+        0.036569299742592924
+      ],
+      [
+        "Flexible single trial",
+        0.2212561689459031,
+        0.03925723139726211
+      ],
+      [
+        "Search free null",
+        0.0689675974527508,
+        0.024198429578512138
+      ]
+    ],
+    "Panel C": [
+      [
+        "Gross portfolio",
+        "Predictors",
+        "Mean on original-volatility scale",
+        "Annualized SR"
+      ],
+      [
+        "All predictors",
+        161,
+        0.08650507740152354,
+        1.4376370133539544
+      ],
+      [
+        "Retained predictors",
+        120,
+        0.11037425549080439,
+        1.5017236337008466
+      ],
+      [
+        "Excluded predictors",
+        41,
+        0.01692026889109379,
+        0.3504772051032226
+      ]
+    ]
+  }
+}
